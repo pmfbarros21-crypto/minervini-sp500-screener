@@ -1,17 +1,17 @@
 # Minervini S&P 500 Screen — 2026-11-19
 
-_Gerado em 2026-12-02T17:27:13.171103+00:00 · 502/504 tickers processados, 2 falharam._
+_Gerado em 2026-12-03T21:32:50.167497+00:00 · 502/504 tickers processados, 2 falharam._
 
 
 ## 🔴 Saúde do mercado: CORRECTION / CAUTION
 
-Índice abaixo de médias-chave — Minervini reduziria exposição e evitaria comprar agressivamente. (dias de distribuição nas últimas 25 sessões: 10)
+Índice abaixo de médias-chave — Minervini reduziria exposição e evitaria comprar agressivamente. (dias de distribuição nas últimas 25 sessões: 9)
 
 ## 🟢 BUY signals
 
 | Ticker | Nome | Preço | RS Rating | VCP Score | Cresc. EPS YoY | Cresc. Receita YoY | Passa fundamentais? | Sinal |
 |---|---|---|---|---|---|---|---|---|
-| **OKTA** | Okta, Inc. | $206.85 | 99 | 12.6 | 73.1% | 10.6% | ✅ | BUY - new Trend Template qualifier |
+| **OKTA** | Okta, Inc. | $206.85 | 99 | 12.6 | 181.4% | 12.4% | ✅ | BUY - new Trend Template qualifier |
 | **FTV** | Fortive | $65.34 | 79 | 6.8 | 213.6% | 7.8% | ✅ | BUY - new Trend Template qualifier |
 | **SPG** | Simon Property Group | $225.22 | 76 | 0.0 | -17.7% | 13.3% | ❌ | BUY - new Trend Template qualifier |
 | **DHR** | Danaher Corporation | $227.56 | 73 | 32.6 | 36.0% | 8.3% | ✅ | BUY - new Trend Template qualifier |
@@ -47,7 +47,7 @@ _Gerado em 2026-12-02T17:27:13.171103+00:00 · 502/504 tickers processados, 2 fa
 | **EMR** | Emerson Electric | $157.6 | 71 | fechou abaixo da SMA50 |
 | **NDSN** | Nordson Corporation | $316.81 | 71 | fechou abaixo da SMA50 |
 | **CF** | CF Industries | $115.76 | 70 | fechou abaixo da SMA50, preço abaixo da SMA150/200 |
-| **PFG** | Principal Financial Group | $107.13 | 70 | fechou abaixo da SMA50, preço abaixo da SMA150/200 |
+| **PFG** | Principal Financial Group | $106.3 | 70 | fechou abaixo da SMA50, preço abaixo da SMA150/200 |
 | **BNY** | BNY Mellon | $144.83 | 69 | fechou abaixo da SMA50, preço abaixo da SMA150/200, RS Rating caiu para 69 |
 | **CL** | Colgate-Palmolive | $96.88 | 69 | RS Rating caiu para 69 |
 | **WAB** | Wabtec | $280.73 | 69 | fechou abaixo da SMA50, RS Rating caiu para 69 |
@@ -65,7 +65,7 @@ _Gerado em 2026-12-02T17:27:13.171103+00:00 · 502/504 tickers processados, 2 fa
 | **SOLV** | Solventum | $85.8 | 59 | fechou abaixo da SMA50, RS Rating caiu para 59 |
 | **ROST** | Ross Stores | $219.88 | 58 | fechou abaixo da SMA50, preço abaixo da SMA150/200, RS Rating caiu para 58 |
 | **PM** | Philip Morris International | $186.43 | 56 | fechou abaixo da SMA50, RS Rating caiu para 56 |
-| **WDAY** | Workday, Inc. | $173.36 | 55 | fechou abaixo da SMA50, RS Rating caiu para 55 |
+| **WDAY** | Workday, Inc. | $173.36 | 56 | fechou abaixo da SMA50, RS Rating caiu para 56 |
 | **GPN** | Global Payments | $83.52 | 53 | fechou abaixo da SMA50, RS Rating caiu para 53 |
 | **GDDY** | GoDaddy | $102.15 | 52 | fechou abaixo da SMA50, RS Rating caiu para 52 |
 | **UNH** | UnitedHealth Group | $330.48 | 31 | fechou abaixo da SMA50, SMA50 cruzou abaixo da SMA150/200, preço abaixo da SMA150/200, RS Rating caiu para 31 |

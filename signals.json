@@ -1,17 +1,17 @@
 {
-  "generated_at_utc": "2026-12-02T17:27:13.171103+00:00",
+  "generated_at_utc": "2026-12-03T21:32:50.167497+00:00",
   "as_of_trading_date": "2026-11-19",
   "universe_size": 504,
   "downloaded_ok": 502,
   "download_failed": [
-    "GOOGL",
+    "AES",
     "VYLR"
   ],
   "market_health": {
     "status": "CORRECTION / CAUTION",
     "detail": "\u00cdndice abaixo de m\u00e9dias-chave \u2014 Minervini reduziria exposi\u00e7\u00e3o e evitaria comprar agressivamente.",
-    "distribution_days": 10,
-    "index_close": 7409.88,
+    "distribution_days": 9,
+    "index_close": 7405.98,
     "index_above_50sma": false,
     "index_above_150_200sma": false
   },
@@ -26,10 +26,10 @@
       "pct_below_52w_high": 12.0,
       "signal": "BUY - new Trend Template qualifier",
       "strong_rs": true,
-      "eps_growth_yoy": 73.1,
-      "revenue_growth_yoy": 10.6,
-      "roe": 4.3,
-      "profit_margin": 9.6,
+      "eps_growth_yoy": 181.4,
+      "revenue_growth_yoy": 12.4,
+      "roe": 5.4,
+      "profit_margin": 11.8,
       "meets_growth_bar": true
     },
     {
@@ -444,7 +444,7 @@
       "ticker": "PFG",
       "name": "Principal Financial Group",
       "sector": "Financials",
-      "price": 107.13,
+      "price": 106.3,
       "rs_rating": 70,
       "vcp_score": 13.3,
       "pct_below_52w_high": 11.6,
@@ -696,13 +696,13 @@
       "name": "Workday, Inc.",
       "sector": "Information Technology",
       "price": 173.36,
-      "rs_rating": 55,
+      "rs_rating": 56,
       "vcp_score": 19.5,
       "pct_below_52w_high": 26.8,
       "signal": "SELL WARNING - saiu do Trend Template",
       "reasons": [
         "fechou abaixo da SMA50",
-        "RS Rating caiu para 55"
+        "RS Rating caiu para 56"
       ]
     },
     {
