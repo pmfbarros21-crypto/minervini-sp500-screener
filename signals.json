@@ -1,63 +1,153 @@
 {
-  "generated_at_utc": "2026-12-10T10:22:39.987644+00:00",
-  "as_of_trading_date": "2026-12-09",
+  "generated_at_utc": "2026-12-11T11:34:05.946394+00:00",
+  "as_of_trading_date": "2026-12-10",
   "universe_size": 504,
-  "downloaded_ok": 502,
+  "downloaded_ok": 503,
   "download_failed": [
-    "GOOG",
     "VYLR"
   ],
   "market_health": {
     "status": "CORRECTION / CAUTION",
     "detail": "\u00cdndice abaixo de m\u00e9dias-chave \u2014 Minervini reduziria exposi\u00e7\u00e3o e evitaria comprar agressivamente.",
     "distribution_days": 9,
-    "index_close": 7258.07,
+    "index_close": 7046.57,
     "index_above_50sma": false,
     "index_above_150_200sma": false
   },
   "buy_signals": [
     {
-      "ticker": "MCK",
-      "name": "McKesson",
-      "sector": "Health Care",
-      "price": 1073.41,
-      "rs_rating": 86,
-      "vcp_score": 25.7,
-      "pct_below_52w_high": 4.2,
+      "ticker": "BALL",
+      "name": "Ball Corporation",
+      "sector": "Materials",
+      "price": 63.97,
+      "rs_rating": 72,
+      "vcp_score": 42.1,
+      "pct_below_52w_high": 7.8,
       "signal": "BUY - new Trend Template qualifier",
-      "strong_rs": true,
-      "eps_growth_yoy": 9.7,
-      "revenue_growth_yoy": 7.6,
-      "roe": null,
-      "profit_margin": 1.1,
-      "meets_growth_bar": false
+      "strong_rs": false,
+      "eps_growth_yoy": null,
+      "revenue_growth_yoy": 23.9,
+      "roe": 9.5,
+      "profit_margin": 3.5,
+      "meets_growth_bar": true
     },
     {
-      "ticker": "TYL",
-      "name": "Tyler Technologies",
-      "sector": "Information Technology",
-      "price": 422.38,
-      "rs_rating": 81,
-      "vcp_score": 21.9,
-      "pct_below_52w_high": 10.1,
+      "ticker": "KIM",
+      "name": "Kimco Realty",
+      "sector": "Real Estate",
+      "price": 25.0,
+      "rs_rating": 70,
+      "vcp_score": 3.3,
+      "pct_below_52w_high": 4.1,
       "signal": "BUY - new Trend Template qualifier",
-      "strong_rs": true,
-      "eps_growth_yoy": 12.7,
-      "revenue_growth_yoy": 8.7,
-      "roe": 10.5,
-      "profit_margin": 13.5,
-      "meets_growth_bar": false
+      "strong_rs": false,
+      "eps_growth_yoy": 102.6,
+      "revenue_growth_yoy": 1.9,
+      "roe": 7.2,
+      "profit_margin": 34.1,
+      "meets_growth_bar": true
     }
   ],
   "sell_signals": [
     {
+      "ticker": "CRL",
+      "name": "Charles River Laboratories",
+      "sector": "Health Care",
+      "price": 327.65,
+      "rs_rating": 98,
+      "vcp_score": 13.4,
+      "pct_below_52w_high": 13.7,
+      "signal": "SELL WARNING - saiu do Trend Template",
+      "reasons": [
+        "fechou abaixo da SMA50"
+      ]
+    },
+    {
+      "ticker": "OKTA",
+      "name": "Okta, Inc.",
+      "sector": "Information Technology",
+      "price": 196.28,
+      "rs_rating": 98,
+      "vcp_score": 0.0,
+      "pct_below_52w_high": 19.9,
+      "signal": "SELL WARNING - saiu do Trend Template",
+      "reasons": [
+        "fechou abaixo da SMA50"
+      ]
+    },
+    {
+      "ticker": "CRWD",
+      "name": "CrowdStrike",
+      "sector": "Information Technology",
+      "price": 234.57,
+      "rs_rating": 97,
+      "vcp_score": 0.0,
+      "pct_below_52w_high": 18.3,
+      "signal": "SELL WARNING - saiu do Trend Template",
+      "reasons": [
+        "fechou abaixo da SMA50"
+      ]
+    },
+    {
       "ticker": "RVTY",
       "name": "Revvity",
       "sector": "Health Care",
-      "price": 151.54,
+      "price": 147.52,
       "rs_rating": 97,
-      "vcp_score": 63.0,
-      "pct_below_52w_high": 11.8,
+      "vcp_score": 65.1,
+      "pct_below_52w_high": 14.1,
+      "signal": "SELL WARNING - saiu do Trend Template",
+      "reasons": [
+        "fechou abaixo da SMA50"
+      ]
+    },
+    {
+      "ticker": "MTD",
+      "name": "Mettler Toledo",
+      "sector": "Health Care",
+      "price": 1665.34,
+      "rs_rating": 95,
+      "vcp_score": 39.5,
+      "pct_below_52w_high": 7.8,
+      "signal": "SELL WARNING - saiu do Trend Template",
+      "reasons": [
+        "fechou abaixo da SMA50"
+      ]
+    },
+    {
+      "ticker": "SWK",
+      "name": "Stanley Black & Decker",
+      "sector": "Industrials",
+      "price": 100.16,
+      "rs_rating": 91,
+      "vcp_score": 5.7,
+      "pct_below_52w_high": 17.7,
+      "signal": "SELL WARNING - saiu do Trend Template",
+      "reasons": [
+        "fechou abaixo da SMA50"
+      ]
+    },
+    {
+      "ticker": "TMO",
+      "name": "Thermo Fisher Scientific",
+      "sector": "Health Care",
+      "price": 673.88,
+      "rs_rating": 90,
+      "vcp_score": 22.8,
+      "pct_below_52w_high": 7.4,
+      "signal": "SELL WARNING - saiu do Trend Template",
+      "reasons": [
+        "fechou abaixo da SMA50"
+      ]
+    },
+    {
+      "ticker": "BAX",
+      "name": "Baxter International",
+      "sector": "Health Care",
+      "price": 25.11,
+      "rs_rating": 87,
+      "vcp_score": 20.5,
+      "pct_below_52w_high": 16.2,
       "signal": "SELL WARNING - saiu do Trend Template",
       "reasons": [
         "fechou abaixo da SMA50"
@@ -67,10 +157,49 @@
       "ticker": "APA",
       "name": "APA Corporation",
       "sector": "Energy",
-      "price": 44.89,
-      "rs_rating": 87,
-      "vcp_score": 28.4,
-      "pct_below_52w_high": 15.2,
+      "price": 43.58,
+      "rs_rating": 86,
+      "vcp_score": 21.7,
+      "pct_below_52w_high": 17.7,
+      "signal": "SELL WARNING - saiu do Trend Template",
+      "reasons": [
+        "fechou abaixo da SMA50"
+      ]
+    },
+    {
+      "ticker": "TRV",
+      "name": "Travelers Companies (The)",
+      "sector": "Financials",
+      "price": 390.8,
+      "rs_rating": 86,
+      "vcp_score": 19.7,
+      "pct_below_52w_high": 6.2,
+      "signal": "SELL WARNING - saiu do Trend Template",
+      "reasons": [
+        "fechou abaixo da SMA50"
+      ]
+    },
+    {
+      "ticker": "NUE",
+      "name": "Nucor",
+      "sector": "Materials",
+      "price": 252.93,
+      "rs_rating": 85,
+      "vcp_score": 6.1,
+      "pct_below_52w_high": 12.1,
+      "signal": "SELL WARNING - saiu do Trend Template",
+      "reasons": [
+        "fechou abaixo da SMA50"
+      ]
+    },
+    {
+      "ticker": "ANET",
+      "name": "Arista Networks",
+      "sector": "Information Technology",
+      "price": 188.07,
+      "rs_rating": 83,
+      "vcp_score": 2.4,
+      "pct_below_52w_high": 13.5,
       "signal": "SELL WARNING - saiu do Trend Template",
       "reasons": [
         "fechou abaixo da SMA50"
@@ -80,10 +209,23 @@
       "ticker": "IQV",
       "name": "IQVIA",
       "sector": "Health Care",
-      "price": 260.69,
-      "rs_rating": 84,
-      "vcp_score": 3.0,
-      "pct_below_52w_high": 8.4,
+      "price": 254.99,
+      "rs_rating": 83,
+      "vcp_score": 12.3,
+      "pct_below_52w_high": 10.4,
+      "signal": "SELL WARNING - saiu do Trend Template",
+      "reasons": [
+        "fechou abaixo da SMA50"
+      ]
+    },
+    {
+      "ticker": "EG",
+      "name": "Everest Group",
+      "sector": "Financials",
+      "price": 402.44,
+      "rs_rating": 81,
+      "vcp_score": 7.1,
+      "pct_below_52w_high": 7.6,
       "signal": "SELL WARNING - saiu do Trend Template",
       "reasons": [
         "fechou abaixo da SMA50"
@@ -93,10 +235,10 @@
       "ticker": "TXN",
       "name": "Texas Instruments",
       "sector": "Information Technology",
-      "price": 284.52,
-      "rs_rating": 84,
-      "vcp_score": 11.3,
-      "pct_below_52w_high": 14.0,
+      "price": 269.79,
+      "rs_rating": 81,
+      "vcp_score": 29.6,
+      "pct_below_52w_high": 18.4,
       "signal": "SELL WARNING - saiu do Trend Template",
       "reasons": [
         "fechou abaixo da SMA50",
@@ -104,26 +246,67 @@
       ]
     },
     {
-      "ticker": "MET",
-      "name": "MetLife",
-      "sector": "Financials",
-      "price": 99.05,
-      "rs_rating": 78,
-      "vcp_score": 7.5,
-      "pct_below_52w_high": 7.2,
+      "ticker": "MRK",
+      "name": "Merck & Co.",
+      "sector": "Health Care",
+      "price": 139.48,
+      "rs_rating": 79,
+      "vcp_score": 24.4,
+      "pct_below_52w_high": 10.6,
       "signal": "SELL WARNING - saiu do Trend Template",
       "reasons": [
         "fechou abaixo da SMA50"
       ]
     },
     {
-      "ticker": "MRK",
-      "name": "Merck & Co.",
-      "sector": "Health Care",
-      "price": 141.91,
-      "rs_rating": 76,
-      "vcp_score": 21.1,
-      "pct_below_52w_high": 9.0,
+      "ticker": "URI",
+      "name": "United Rentals",
+      "sector": "Industrials",
+      "price": 1048.82,
+      "rs_rating": 79,
+      "vcp_score": 0.0,
+      "pct_below_52w_high": 12.6,
+      "signal": "SELL WARNING - saiu do Trend Template",
+      "reasons": [
+        "fechou abaixo da SMA50",
+        "pre\u00e7o abaixo da SMA150/200"
+      ]
+    },
+    {
+      "ticker": "AAPL",
+      "name": "Apple Inc.",
+      "sector": "Information Technology",
+      "price": 341.43,
+      "rs_rating": 78,
+      "vcp_score": 24.8,
+      "pct_below_52w_high": 5.4,
+      "signal": "SELL WARNING - saiu do Trend Template",
+      "reasons": [
+        "fechou abaixo da SMA50"
+      ]
+    },
+    {
+      "ticker": "BEN",
+      "name": "Franklin Resources",
+      "sector": "Financials",
+      "price": 32.34,
+      "rs_rating": 78,
+      "vcp_score": 25.8,
+      "pct_below_52w_high": 12.1,
+      "signal": "SELL WARNING - saiu do Trend Template",
+      "reasons": [
+        "fechou abaixo da SMA50",
+        "pre\u00e7o abaixo da SMA150/200"
+      ]
+    },
+    {
+      "ticker": "HPQ",
+      "name": "HP Inc.",
+      "sector": "Information Technology",
+      "price": 29.35,
+      "rs_rating": 77,
+      "vcp_score": 1.1,
+      "pct_below_52w_high": 18.2,
       "signal": "SELL WARNING - saiu do Trend Template",
       "reasons": [
         "fechou abaixo da SMA50"
@@ -133,9 +316,22 @@
       "ticker": "COP",
       "name": "ConocoPhillips",
       "sector": "Energy",
-      "price": 136.12,
-      "rs_rating": 73,
-      "vcp_score": 33.8,
+      "price": 135.2,
+      "rs_rating": 76,
+      "vcp_score": 36.8,
+      "pct_below_52w_high": 11.8,
+      "signal": "SELL WARNING - saiu do Trend Template",
+      "reasons": [
+        "fechou abaixo da SMA50"
+      ]
+    },
+    {
+      "ticker": "GRMN",
+      "name": "Garmin",
+      "sector": "Consumer Discretionary",
+      "price": 277.92,
+      "rs_rating": 75,
+      "vcp_score": 14.3,
       "pct_below_52w_high": 11.2,
       "signal": "SELL WARNING - saiu do Trend Template",
       "reasons": [
@@ -143,13 +339,13 @@
       ]
     },
     {
-      "ticker": "KDP",
-      "name": "Keurig Dr Pepper",
-      "sector": "Consumer Staples",
-      "price": 34.18,
-      "rs_rating": 72,
-      "vcp_score": 13.2,
-      "pct_below_52w_high": 10.7,
+      "ticker": "NDSN",
+      "name": "Nordson Corporation",
+      "sector": "Industrials",
+      "price": 317.29,
+      "rs_rating": 75,
+      "vcp_score": 1.3,
+      "pct_below_52w_high": 6.9,
       "signal": "SELL WARNING - saiu do Trend Template",
       "reasons": [
         "fechou abaixo da SMA50"
@@ -159,10 +355,88 @@
       "ticker": "CVX",
       "name": "Chevron Corporation",
       "sector": "Energy",
-      "price": 212.37,
+      "price": 210.08,
+      "rs_rating": 74,
+      "vcp_score": 32.1,
+      "pct_below_52w_high": 10.4,
+      "signal": "SELL WARNING - saiu do Trend Template",
+      "reasons": [
+        "fechou abaixo da SMA50"
+      ]
+    },
+    {
+      "ticker": "FAST",
+      "name": "Fastenal",
+      "sector": "Industrials",
+      "price": 51.69,
+      "rs_rating": 74,
+      "vcp_score": 26.6,
+      "pct_below_52w_high": 8.1,
+      "signal": "SELL WARNING - saiu do Trend Template",
+      "reasons": [
+        "fechou abaixo da SMA50"
+      ]
+    },
+    {
+      "ticker": "PLTR",
+      "name": "Palantir Technologies",
+      "sector": "Information Technology",
+      "price": 180.87,
+      "rs_rating": 73,
+      "vcp_score": 20.4,
+      "pct_below_52w_high": 15.1,
+      "signal": "SELL WARNING - saiu do Trend Template",
+      "reasons": [
+        "fechou abaixo da SMA50"
+      ]
+    },
+    {
+      "ticker": "EOG",
+      "name": "EOG Resources",
+      "sector": "Energy",
+      "price": 147.93,
+      "rs_rating": 71,
+      "vcp_score": 28.5,
+      "pct_below_52w_high": 10.8,
+      "signal": "SELL WARNING - saiu do Trend Template",
+      "reasons": [
+        "fechou abaixo da SMA50"
+      ]
+    },
+    {
+      "ticker": "WAB",
+      "name": "Wabtec",
+      "sector": "Industrials",
+      "price": 281.82,
+      "rs_rating": 71,
+      "vcp_score": 18.0,
+      "pct_below_52w_high": 8.4,
+      "signal": "SELL WARNING - saiu do Trend Template",
+      "reasons": [
+        "fechou abaixo da SMA50"
+      ]
+    },
+    {
+      "ticker": "DHR",
+      "name": "Danaher Corporation",
+      "sector": "Health Care",
+      "price": 222.15,
       "rs_rating": 70,
-      "vcp_score": 28.8,
-      "pct_below_52w_high": 9.4,
+      "vcp_score": 29.2,
+      "pct_below_52w_high": 8.0,
+      "signal": "SELL WARNING - saiu do Trend Template",
+      "reasons": [
+        "fechou abaixo da SMA50"
+      ]
+    },
+    {
+      "ticker": "GPN",
+      "name": "Global Payments",
+      "sector": "Financials",
+      "price": 86.48,
+      "rs_rating": 70,
+      "vcp_score": 43.3,
+      "pct_below_52w_high": 15.7,
       "signal": "SELL WARNING - saiu do Trend Template",
       "reasons": [
         "fechou abaixo da SMA50"
@@ -172,36 +446,39 @@
       "ticker": "CSX",
       "name": "CSX Corporation",
       "sector": "Industrials",
-      "price": 49.7,
-      "rs_rating": 70,
-      "vcp_score": 4.2,
-      "pct_below_52w_high": 6.8,
-      "signal": "SELL WARNING - saiu do Trend Template",
-      "reasons": [
-        "fechou abaixo da SMA50"
-      ]
-    },
-    {
-      "ticker": "PYPL",
-      "name": "PayPal",
-      "sector": "Financials",
-      "price": 56.81,
-      "rs_rating": 70,
-      "vcp_score": 5.7,
-      "pct_below_52w_high": 9.0,
-      "signal": "SELL WARNING - saiu do Trend Template",
-      "reasons": [
-        "fechou abaixo da SMA50"
-      ]
-    },
-    {
-      "ticker": "ED",
-      "name": "Consolidated Edison",
-      "sector": "Utilities",
-      "price": 118.89,
+      "price": 48.21,
       "rs_rating": 69,
-      "vcp_score": 18.1,
-      "pct_below_52w_high": 3.1,
+      "vcp_score": 7.2,
+      "pct_below_52w_high": 9.6,
+      "signal": "SELL WARNING - saiu do Trend Template",
+      "reasons": [
+        "fechou abaixo da SMA50",
+        "pre\u00e7o abaixo da SMA150/200",
+        "RS Rating caiu para 69"
+      ]
+    },
+    {
+      "ticker": "KDP",
+      "name": "Keurig Dr Pepper",
+      "sector": "Consumer Staples",
+      "price": 33.09,
+      "rs_rating": 69,
+      "vcp_score": 4.6,
+      "pct_below_52w_high": 13.6,
+      "signal": "SELL WARNING - saiu do Trend Template",
+      "reasons": [
+        "fechou abaixo da SMA50",
+        "RS Rating caiu para 69"
+      ]
+    },
+    {
+      "ticker": "UPS",
+      "name": "United Parcel Service",
+      "sector": "Industrials",
+      "price": 109.23,
+      "rs_rating": 69,
+      "vcp_score": 2.4,
+      "pct_below_52w_high": 10.0,
       "signal": "SELL WARNING - saiu do Trend Template",
       "reasons": [
         "RS Rating caiu para 69"
@@ -211,95 +488,57 @@
       "ticker": "DAL",
       "name": "Delta Air Lines",
       "sector": "Industrials",
-      "price": 82.14,
-      "rs_rating": 69,
-      "vcp_score": 23.2,
-      "pct_below_52w_high": 13.7,
+      "price": 80.16,
+      "rs_rating": 68,
+      "vcp_score": 28.3,
+      "pct_below_52w_high": 15.8,
       "signal": "SELL WARNING - saiu do Trend Template",
       "reasons": [
         "fechou abaixo da SMA50",
         "SMA50 cruzou abaixo da SMA150/200",
         "pre\u00e7o abaixo da SMA150/200",
-        "RS Rating caiu para 69"
+        "RS Rating caiu para 68"
       ]
     },
     {
-      "ticker": "EOG",
-      "name": "EOG Resources",
-      "sector": "Energy",
-      "price": 150.11,
-      "rs_rating": 69,
-      "vcp_score": 26.6,
-      "pct_below_52w_high": 9.5,
+      "ticker": "IEX",
+      "name": "IDEX Corporation",
+      "sector": "Industrials",
+      "price": 223.53,
+      "rs_rating": 68,
+      "vcp_score": 23.5,
+      "pct_below_52w_high": 8.0,
       "signal": "SELL WARNING - saiu do Trend Template",
       "reasons": [
         "fechou abaixo da SMA50",
-        "RS Rating caiu para 69"
+        "pre\u00e7o abaixo da SMA150/200",
+        "RS Rating caiu para 68"
+      ]
+    },
+    {
+      "ticker": "SPGI",
+      "name": "S&P Global",
+      "sector": "Financials",
+      "price": 460.61,
+      "rs_rating": 68,
+      "vcp_score": 26.5,
+      "pct_below_52w_high": 11.0,
+      "signal": "SELL WARNING - saiu do Trend Template",
+      "reasons": [
+        "RS Rating caiu para 68"
       ]
     },
     {
       "ticker": "APD",
       "name": "Air Products",
       "sector": "Materials",
-      "price": 309.02,
-      "rs_rating": 68,
-      "vcp_score": 6.4,
-      "pct_below_52w_high": 5.0,
-      "signal": "SELL WARNING - saiu do Trend Template",
-      "reasons": [
-        "RS Rating caiu para 68"
-      ]
-    },
-    {
-      "ticker": "CB",
-      "name": "Chubb Limited",
-      "sector": "Financials",
-      "price": 372.12,
-      "rs_rating": 68,
-      "vcp_score": 16.0,
-      "pct_below_52w_high": 3.2,
-      "signal": "SELL WARNING - saiu do Trend Template",
-      "reasons": [
-        "RS Rating caiu para 68"
-      ]
-    },
-    {
-      "ticker": "EMR",
-      "name": "Emerson Electric",
-      "sector": "Industrials",
-      "price": 161.46,
-      "rs_rating": 68,
-      "vcp_score": 9.2,
-      "pct_below_52w_high": 6.3,
+      "price": 297.83,
+      "rs_rating": 67,
+      "vcp_score": 4.4,
+      "pct_below_52w_high": 8.4,
       "signal": "SELL WARNING - saiu do Trend Template",
       "reasons": [
         "fechou abaixo da SMA50",
-        "RS Rating caiu para 68"
-      ]
-    },
-    {
-      "ticker": "SBUX",
-      "name": "Starbucks",
-      "sector": "Consumer Discretionary",
-      "price": 108.08,
-      "rs_rating": 68,
-      "vcp_score": 27.9,
-      "pct_below_52w_high": 3.6,
-      "signal": "SELL WARNING - saiu do Trend Template",
-      "reasons": [
-        "RS Rating caiu para 68"
-      ]
-    },
-    {
-      "ticker": "PKG",
-      "name": "Packaging Corporation of America",
-      "sector": "Materials",
-      "price": 245.3,
-      "rs_rating": 67,
-      "vcp_score": 0.0,
-      "pct_below_52w_high": 6.6,
-      "signal": "SELL WARNING - saiu do Trend Template",
-      "reasons": [
         "RS Rating caiu para 67"
       ]
     },
@@ -307,107 +546,156 @@
       "ticker": "UNP",
       "name": "Union Pacific Corporation",
       "sector": "Industrials",
-      "price": 293.05,
+      "price": 284.58,
       "rs_rating": 67,
-      "vcp_score": 0.6,
-      "pct_below_52w_high": 6.4,
+      "vcp_score": 9.3,
+      "pct_below_52w_high": 9.1,
       "signal": "SELL WARNING - saiu do Trend Template",
       "reasons": [
+        "fechou abaixo da SMA50",
         "RS Rating caiu para 67"
       ]
     },
     {
-      "ticker": "VRTX",
-      "name": "Vertex Pharmaceuticals",
-      "sector": "Health Care",
-      "price": 541.07,
-      "rs_rating": 67,
+      "ticker": "MET",
+      "name": "MetLife",
+      "sector": "Financials",
+      "price": 91.56,
+      "rs_rating": 66,
       "vcp_score": 0.0,
-      "pct_below_52w_high": 5.4,
+      "pct_below_52w_high": 14.2,
       "signal": "SELL WARNING - saiu do Trend Template",
       "reasons": [
-        "RS Rating caiu para 67"
+        "fechou abaixo da SMA50",
+        "pre\u00e7o abaixo da SMA150/200",
+        "RS Rating caiu para 66"
       ]
     },
     {
-      "ticker": "JNJ",
-      "name": "Johnson & Johnson",
-      "sector": "Health Care",
-      "price": 266.58,
-      "rs_rating": 65,
-      "vcp_score": 13.3,
-      "pct_below_52w_high": 7.7,
+      "ticker": "PYPL",
+      "name": "PayPal",
+      "sector": "Financials",
+      "price": 54.56,
+      "rs_rating": 66,
+      "vcp_score": 5.1,
+      "pct_below_52w_high": 12.6,
       "signal": "SELL WARNING - saiu do Trend Template",
       "reasons": [
-        "RS Rating caiu para 65"
+        "fechou abaixo da SMA50",
+        "RS Rating caiu para 66"
       ]
     },
     {
-      "ticker": "BF-B",
-      "name": "Brown\u2013Forman",
-      "sector": "Consumer Staples",
-      "price": 28.95,
-      "rs_rating": 64,
-      "vcp_score": 0.0,
-      "pct_below_52w_high": 7.8,
+      "ticker": "SBUX",
+      "name": "Starbucks",
+      "sector": "Consumer Discretionary",
+      "price": 104.19,
+      "rs_rating": 66,
+      "vcp_score": 30.3,
+      "pct_below_52w_high": 7.1,
       "signal": "SELL WARNING - saiu do Trend Template",
       "reasons": [
-        "RS Rating caiu para 64"
+        "RS Rating caiu para 66"
       ]
     },
     {
       "ticker": "INCY",
       "name": "Incyte",
       "sector": "Health Care",
-      "price": 118.8,
-      "rs_rating": 63,
-      "vcp_score": 7.9,
-      "pct_below_52w_high": 10.4,
+      "price": 116.45,
+      "rs_rating": 65,
+      "vcp_score": 8.5,
+      "pct_below_52w_high": 12.2,
       "signal": "SELL WARNING - saiu do Trend Template",
       "reasons": [
-        "RS Rating caiu para 63"
+        "fechou abaixo da SMA50",
+        "RS Rating caiu para 65"
       ]
     },
     {
-      "ticker": "PRU",
-      "name": "Prudential Financial",
-      "sector": "Financials",
-      "price": 117.65,
-      "rs_rating": 61,
-      "vcp_score": 12.9,
-      "pct_below_52w_high": 7.6,
+      "ticker": "PKG",
+      "name": "Packaging Corporation of America",
+      "sector": "Materials",
+      "price": 238.67,
+      "rs_rating": 65,
+      "vcp_score": 9.3,
+      "pct_below_52w_high": 9.1,
       "signal": "SELL WARNING - saiu do Trend Template",
       "reasons": [
-        "RS Rating caiu para 61"
+        "fechou abaixo da SMA50",
+        "RS Rating caiu para 65"
+      ]
+    },
+    {
+      "ticker": "EMR",
+      "name": "Emerson Electric",
+      "sector": "Industrials",
+      "price": 152.84,
+      "rs_rating": 64,
+      "vcp_score": 12.5,
+      "pct_below_52w_high": 11.3,
+      "signal": "SELL WARNING - saiu do Trend Template",
+      "reasons": [
+        "fechou abaixo da SMA50",
+        "RS Rating caiu para 64"
       ]
     },
     {
       "ticker": "SWKS",
       "name": "Skyworks Solutions",
       "sector": "Information Technology",
-      "price": 78.32,
-      "rs_rating": 55,
+      "price": 75.41,
+      "rs_rating": 63,
       "vcp_score": 13.0,
-      "pct_below_52w_high": 16.0,
+      "pct_below_52w_high": 19.1,
       "signal": "SELL WARNING - saiu do Trend Template",
       "reasons": [
         "fechou abaixo da SMA50",
-        "RS Rating caiu para 55"
+        "RS Rating caiu para 63"
+      ]
+    },
+    {
+      "ticker": "JNJ",
+      "name": "Johnson & Johnson",
+      "sector": "Health Care",
+      "price": 257.19,
+      "rs_rating": 60,
+      "vcp_score": 11.5,
+      "pct_below_52w_high": 10.9,
+      "signal": "SELL WARNING - saiu do Trend Template",
+      "reasons": [
+        "fechou abaixo da SMA50",
+        "RS Rating caiu para 60"
+      ]
+    },
+    {
+      "ticker": "PRU",
+      "name": "Prudential Financial",
+      "sector": "Financials",
+      "price": 109.08,
+      "rs_rating": 45,
+      "vcp_score": 3.9,
+      "pct_below_52w_high": 14.3,
+      "signal": "SELL WARNING - saiu do Trend Template",
+      "reasons": [
+        "fechou abaixo da SMA50",
+        "pre\u00e7o abaixo da SMA150/200",
+        "RS Rating caiu para 45"
       ]
     },
     {
       "ticker": "APH",
       "name": "Amphenol",
       "sector": "Information Technology",
-      "price": 77.32,
-      "rs_rating": 40,
-      "vcp_score": 9.4,
-      "pct_below_52w_high": 14.0,
+      "price": 73.26,
+      "rs_rating": 39,
+      "vcp_score": 13.7,
+      "pct_below_52w_high": 18.5,
       "signal": "SELL WARNING - saiu do Trend Template",
       "reasons": [
         "fechou abaixo da SMA50",
         "pre\u00e7o abaixo da SMA150/200",
-        "RS Rating caiu para 40"
+        "RS Rating caiu para 39"
       ]
     }
   ],
@@ -416,10 +704,10 @@
       "ticker": "PTC",
       "name": "PTC Inc.",
       "sector": "Information Technology",
-      "price": 196.85,
-      "rs_rating": 96,
-      "vcp_score": 75.9,
-      "pct_below_52w_high": 0.2,
+      "price": 196.18,
+      "rs_rating": 97,
+      "vcp_score": 82.0,
+      "pct_below_52w_high": 0.5,
       "signal": "WATCH - VCP forming, in base",
       "eps_growth_yoy": -54.8,
       "revenue_growth_yoy": -24.7,
@@ -433,10 +721,10 @@
       "ticker": "GME",
       "name": "GameStop Corp.",
       "sector": "Consumer Discretionary",
-      "price": 25.33,
-      "rs_rating": 66,
-      "vcp_score": 26.3,
-      "pct_below_52w_high": 10.5,
+      "price": 25.23,
+      "rs_rating": 75,
+      "vcp_score": 30.7,
+      "pct_below_52w_high": 10.8,
       "passes_trend_template": false,
       "criteria": {
         "acima_sma150_e_sma200": true,
