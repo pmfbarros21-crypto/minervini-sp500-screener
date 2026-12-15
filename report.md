@@ -1,6 +1,6 @@
-# Minervini S&P 500 Screen — 2026-12-11
+# Minervini S&P 500 Screen — 2026-12-15
 
-_Gerado em 2026-12-12T11:51:46.149771+00:00 · 502/504 tickers processados, 2 falharam._
+_Gerado em 2026-12-15T16:01:04.021722+00:00 · 503/504 tickers processados, 1 falharam._
 
 
 ## 🔴 Saúde do mercado: CORRECTION / CAUTION
@@ -11,79 +11,93 @@ _Gerado em 2026-12-12T11:51:46.149771+00:00 · 502/504 tickers processados, 2 fa
 
 | Ticker | Nome | Preço | RS Rating | VCP Score | Cresc. EPS YoY | Cresc. Receita YoY | Passa fundamentais? | Sinal |
 |---|---|---|---|---|---|---|---|---|
-| **ACN** | Accenture | $238.93 | 88 | 7.5 | 40.8% | 6.2% | ✅ | BUY - new Trend Template qualifier |
-| **BR** | Broadridge Financial Solutions | $196.97 | 76 | 0.0 | -42.7% | 5.0% | ❌ | BUY - breakout with volume |
-| **FOXA** | Fox Corporation (Class A) | $70.47 | 71 | 21.4 | 57.4% | 22.3% | ✅ | BUY - new Trend Template qualifier |
-| **FOX** | Fox Corporation (Class B) | $63.19 | 71 | 16.4 | 57.4% | 22.3% | ✅ | BUY - new Trend Template qualifier |
-| **J** | Jacobs Solutions | $149.75 | 70 | 23.8 | 35.4% | 49.4% | ✅ | BUY - new Trend Template qualifier |
+| **IDXX** | Idexx Laboratories | $693.68 | 91 | 49.4 | 15.5% | 9.9% | ❌ | BUY - new Trend Template qualifier |
 
 ## 🔴 SELL warnings
 
 | Ticker | Nome | Preço | RS Rating | Motivo |
 |---|---|---|---|---|
-| **CRL** | Charles River Laboratories | $326.71 | 98 | fechou abaixo da SMA50 |
-| **HUM** | Humana | $414.77 | 98 | fechou abaixo da SMA50 |
-| **OKTA** | Okta, Inc. | $195.5 | 98 | fechou abaixo da SMA50 |
-| **CRWD** | CrowdStrike | $231.4 | 97 | fechou abaixo da SMA50 |
-| **RVTY** | Revvity | $147.57 | 96 | fechou abaixo da SMA50 |
-| **BBY** | Best Buy | $97.54 | 93 | fechou abaixo da SMA50 |
-| **SWK** | Stanley Black & Decker | $101.71 | 93 | fechou abaixo da SMA50 |
-| **FDS** | FactSet | $308.14 | 88 | fechou abaixo da SMA50 |
-| **TMO** | Thermo Fisher Scientific | $671.34 | 88 | fechou abaixo da SMA50 |
-| **IQV** | IQVIA | $255.74 | 85 | fechou abaixo da SMA50 |
-| **NUE** | Nucor | $251.41 | 85 | fechou abaixo da SMA50 |
-| **TRGP** | Targa Resources | $290.82 | 84 | fechou abaixo da SMA50 |
-| **TXN** | Texas Instruments | $275.85 | 84 | fechou abaixo da SMA50, preço abaixo da SMA150/200 |
-| **TRV** | Travelers Companies (The) | $379.68 | 81 | fechou abaixo da SMA50 |
-| **DAL** | Delta Air Lines | $85.58 | 80 | SMA50 cruzou abaixo da SMA150/200 |
-| **MRK** | Merck & Co. | $139.17 | 79 | fechou abaixo da SMA50 |
-| **URI** | United Rentals | $1056.86 | 79 | fechou abaixo da SMA50, preço abaixo da SMA150/200 |
-| **AAPL** | Apple Inc. | $338.65 | 77 | fechou abaixo da SMA50 |
-| **FAST** | Fastenal | $52.41 | 76 | fechou abaixo da SMA50 |
-| **BEN** | Franklin Resources | $31.72 | 75 | fechou abaixo da SMA50, preço abaixo da SMA150/200 |
-| **EG** | Everest Group | $388.3 | 74 | fechou abaixo da SMA50 |
-| **GRMN** | Garmin | $275.48 | 74 | fechou abaixo da SMA50 |
-| **WAB** | Wabtec | $285.99 | 73 | fechou abaixo da SMA50 |
-| **APA** | APA Corporation | $39.98 | 72 | fechou abaixo da SMA50, preço abaixo da SMA150/200 |
-| **GPN** | Global Payments | $86.78 | 72 | fechou abaixo da SMA50 |
-| **HPQ** | HP Inc. | $28.39 | 72 | fechou abaixo da SMA50 |
-| **ALL** | Allstate | $251.04 | 70 | fechou abaixo da SMA50 |
-| **CSX** | CSX Corporation | $48.37 | 70 | fechou abaixo da SMA50, preço abaixo da SMA150/200 |
-| **MDLZ** | Mondelez International | $64.59 | 70 | fechou abaixo da SMA50 |
-| **BF-B** | Brown–Forman | $28.84 | 69 | RS Rating caiu para 69 |
-| **PLTR** | Palantir Technologies | $179.83 | 69 | fechou abaixo da SMA50, RS Rating caiu para 69 |
-| **UNP** | Union Pacific Corporation | $286.6 | 69 | fechou abaixo da SMA50, RS Rating caiu para 69 |
-| **UPS** | United Parcel Service | $109.63 | 69 | RS Rating caiu para 69 |
-| **IEX** | IDEX Corporation | $226.04 | 68 | fechou abaixo da SMA50, preço abaixo da SMA150/200, RS Rating caiu para 68 |
-| **KDP** | Keurig Dr Pepper | $32.94 | 68 | fechou abaixo da SMA50, RS Rating caiu para 68 |
-| **PYPL** | PayPal | $55.49 | 67 | fechou abaixo da SMA50, RS Rating caiu para 67 |
-| **SPGI** | S&P Global | $459.89 | 67 | RS Rating caiu para 67 |
-| **DHR** | Danaher Corporation | $222.37 | 66 | fechou abaixo da SMA50, RS Rating caiu para 66 |
-| **EMR** | Emerson Electric | $154.38 | 65 | fechou abaixo da SMA50, RS Rating caiu para 65 |
-| **PKG** | Packaging Corporation of America | $240.99 | 65 | fechou abaixo da SMA50, RS Rating caiu para 65 |
-| **SBUX** | Starbucks | $102.76 | 65 | fechou abaixo da SMA50, RS Rating caiu para 65 |
-| **CB** | Chubb Limited | $356.23 | 64 | fechou abaixo da SMA50, RS Rating caiu para 64 |
-| **COP** | ConocoPhillips | $128.37 | 63 | fechou abaixo da SMA50, RS Rating caiu para 63 |
-| **JNJ** | Johnson & Johnson | $258.48 | 62 | fechou abaixo da SMA50, RS Rating caiu para 62 |
-| **SWKS** | Skyworks Solutions | $78.21 | 62 | fechou abaixo da SMA50, RS Rating caiu para 62 |
-| **APD** | Air Products | $294.32 | 61 | fechou abaixo da SMA50, preço abaixo da SMA150/200, RS Rating caiu para 61 |
-| **CVX** | Chevron Corporation | $198.47 | 60 | fechou abaixo da SMA50, RS Rating caiu para 60 |
-| **EOG** | EOG Resources | $140.0 | 55 | fechou abaixo da SMA50, preço abaixo da SMA150/200, RS Rating caiu para 55 |
-| **MET** | MetLife | $88.72 | 54 | fechou abaixo da SMA50, preço abaixo da SMA150/200, RS Rating caiu para 54 |
-| **APH** | Amphenol | $74.54 | 43 | fechou abaixo da SMA50, preço abaixo da SMA150/200, RS Rating caiu para 43 |
-| **PRU** | Prudential Financial | $105.94 | 37 | fechou abaixo da SMA50, preço abaixo da SMA150/200, RS Rating caiu para 37 |
+| **MRNA** | Moderna | $221.34 | 99 | fechou abaixo da SMA50 |
+| **CRL** | Charles River Laboratories | $323.06 | 98 | fechou abaixo da SMA50 |
+| **CRWD** | CrowdStrike | $231.24 | 98 | fechou abaixo da SMA50 |
+| **OKTA** | Okta, Inc. | $201.5 | 98 | fechou abaixo da SMA50 |
+| **HUM** | Humana | $409.58 | 97 | fechou abaixo da SMA50 |
+| **RVTY** | Revvity | $147.26 | 96 | fechou abaixo da SMA50 |
+| **A** | Agilent Technologies | $175.49 | 95 | fechou abaixo da SMA50 |
+| **BAX** | Baxter International | $25.38 | 93 | fechou abaixo da SMA50 |
+| **CPAY** | Corpay | $430.12 | 92 | fechou abaixo da SMA50 |
+| **MTD** | Mettler Toledo | $1620.89 | 92 | fechou abaixo da SMA50 |
+| **SWK** | Stanley Black & Decker | $96.2 | 90 | fechou abaixo da SMA50 |
+| **ABBV** | AbbVie | $282.82 | 89 | fechou abaixo da SMA50 |
+| **IQV** | IQVIA | $257.53 | 89 | fechou abaixo da SMA50 |
+| **BBY** | Best Buy | $91.83 | 88 | fechou abaixo da SMA50 |
+| **MAR** | Marriott International | $404.55 | 87 | fechou abaixo da SMA50 |
+| **EXPD** | Expeditors International | $195.91 | 86 | fechou abaixo da SMA50 |
+| **HST** | Host Hotels & Resorts | $24.15 | 86 | fechou abaixo da SMA50 |
+| **MAS** | Masco | $79.08 | 86 | fechou abaixo da SMA50 |
+| **TMO** | Thermo Fisher Scientific | $663.08 | 86 | fechou abaixo da SMA50 |
+| **ACN** | Accenture | $227.77 | 85 | fechou abaixo da SMA50 |
+| **AIZ** | Assurant | $297.89 | 85 | fechou abaixo da SMA50 |
+| **KO** | Coca-Cola Company (The) | $93.33 | 84 | fechou abaixo da SMA50 |
+| **CTAS** | Cintas | $218.41 | 83 | fechou abaixo da SMA50 |
+| **FDS** | FactSet | $294.21 | 83 | fechou abaixo da SMA50 |
+| **HLT** | Hilton Worldwide | $356.71 | 82 | fechou abaixo da SMA50 |
+| **NUE** | Nucor | $243.36 | 82 | fechou abaixo da SMA50, preço abaixo da SMA150/200 |
+| **SJM** | J.M. Smucker Company (The) | $127.32 | 81 | fechou abaixo da SMA50 |
+| **GRMN** | Garmin | $277.8 | 80 | fechou abaixo da SMA50 |
+| **TXN** | Texas Instruments | $261.82 | 80 | fechou abaixo da SMA50, preço abaixo da SMA150/200 |
+| **GILD** | Gilead Sciences | $156.51 | 79 | fechou abaixo da SMA50 |
+| **NDSN** | Nordson Corporation | $321.81 | 79 | fechou abaixo da SMA50 |
+| **TRV** | Travelers Companies (The) | $372.49 | 78 | fechou abaixo da SMA50 |
+| **URI** | United Rentals | $1025.13 | 77 | fechou abaixo da SMA50, preço abaixo da SMA150/200 |
+| **MMM** | 3M | $178.77 | 76 | fechou abaixo da SMA50 |
+| **FAST** | Fastenal | $51.41 | 75 | fechou abaixo da SMA50 |
+| **CL** | Colgate-Palmolive | $95.63 | 74 | fechou abaixo da SMA50 |
+| **EG** | Everest Group | $385.54 | 74 | fechou abaixo da SMA50 |
+| **AAPL** | Apple Inc. | $328.9 | 73 | fechou abaixo da SMA50 |
+| **FTV** | Fortive | $62.42 | 73 | fechou abaixo da SMA50 |
+| **MRK** | Merck & Co. | $135.52 | 73 | fechou abaixo da SMA50 |
+| **GPN** | Global Payments | $84.91 | 72 | fechou abaixo da SMA50 |
+| **CSX** | CSX Corporation | $47.54 | 71 | fechou abaixo da SMA50, preço abaixo da SMA150/200 |
+| **PLTR** | Palantir Technologies | $179.0 | 71 | fechou abaixo da SMA50 |
+| **SBUX** | Starbucks | $103.0 | 71 | fechou abaixo da SMA50 |
+| **APA** | APA Corporation | $38.81 | 70 | fechou abaixo da SMA50, preço abaixo da SMA150/200 |
+| **BALL** | Ball Corporation | $63.68 | 70 | fechou abaixo da SMA50 |
+| **PPG** | PPG Industries | $116.04 | 70 | fechou abaixo da SMA50 |
+| **ALL** | Allstate | $247.12 | 69 | fechou abaixo da SMA50, RS Rating caiu para 69 |
+| **KDP** | Keurig Dr Pepper | $32.45 | 69 | fechou abaixo da SMA50, RS Rating caiu para 69 |
+| **UNP** | Union Pacific Corporation | $281.95 | 69 | fechou abaixo da SMA50, preço abaixo da SMA150/200, RS Rating caiu para 69 |
+| **BF-B** | Brown–Forman | $28.25 | 68 | fechou abaixo da SMA50, RS Rating caiu para 68 |
+| **ED** | Consolidated Edison | $115.22 | 68 | fechou abaixo da SMA50, RS Rating caiu para 68 |
+| **IEX** | IDEX Corporation | $224.17 | 68 | fechou abaixo da SMA50, preço abaixo da SMA150/200, RS Rating caiu para 68 |
+| **DHR** | Danaher Corporation | $221.61 | 67 | fechou abaixo da SMA50, RS Rating caiu para 67 |
+| **J** | Jacobs Solutions | $146.43 | 67 | fechou abaixo da SMA50, RS Rating caiu para 67 |
+| **WAB** | Wabtec | $277.85 | 67 | fechou abaixo da SMA50, preço abaixo da SMA150/200, RS Rating caiu para 67 |
+| **DAL** | Delta Air Lines | $80.73 | 66 | fechou abaixo da SMA50, SMA50 cruzou abaixo da SMA150/200, preço abaixo da SMA150/200, RS Rating caiu para 66 |
+| **EMR** | Emerson Electric | $153.39 | 66 | fechou abaixo da SMA50, RS Rating caiu para 66 |
+| **MDLZ** | Mondelez International | $63.02 | 66 | fechou abaixo da SMA50, RS Rating caiu para 66 |
+| **BEN** | Franklin Resources | $30.2 | 65 | fechou abaixo da SMA50, preço abaixo da SMA150/200, RS Rating caiu para 65 |
+| **HPQ** | HP Inc. | $26.89 | 65 | fechou abaixo da SMA50, preço abaixo da SMA150/200, RS Rating caiu para 65 |
+| **COP** | ConocoPhillips | $124.95 | 64 | fechou abaixo da SMA50, preço abaixo da SMA150/200, RS Rating caiu para 64 |
+| **PYPL** | PayPal | $53.62 | 64 | fechou abaixo da SMA50, RS Rating caiu para 64 |
+| **SPGI** | S&P Global | $441.69 | 62 | fechou abaixo da SMA50, RS Rating caiu para 62 |
+| **APD** | Air Products | $289.09 | 60 | fechou abaixo da SMA50, preço abaixo da SMA150/200, RS Rating caiu para 60 |
+| **CB** | Chubb Limited | $349.42 | 60 | fechou abaixo da SMA50, RS Rating caiu para 60 |
+| **CVX** | Chevron Corporation | $193.99 | 58 | fechou abaixo da SMA50, preço abaixo da SMA150/200, RS Rating caiu para 58 |
+| **EOG** | EOG Resources | $137.47 | 58 | fechou abaixo da SMA50, preço abaixo da SMA150/200, RS Rating caiu para 58 |
+| **MET** | MetLife | $86.11 | 49 | fechou abaixo da SMA50, preço abaixo da SMA150/200, RS Rating caiu para 49 |
 
 ## 👀 Watchlist (a formar base, VCP em contração)
 
 | Ticker | Nome | Preço | RS Rating | VCP Score |
 |---|---|---|---|---|
-| PTC | PTC Inc. | $196.2 | 97 | 76.1 |
+| PTC | PTC Inc. | $196.6 | 97 | 72.7 |
 
 ## 📌 Tickers extra (fora do S&P 500) — status diário
 
 | Ticker | Nome | Preço | RS Rating | VCP Score | Trend Template completo? | Fundamentais |
 |---|---|---|---|---|---|---|
-| **GME** | GameStop Corp. | $20.8 | 30 | 5.7 | ❌ | ❌ |
+| **GME** | GameStop Corp. | $20.76 | 24 | 2.5 | ❌ | ❌ |
 
 ---
 _Isto é uma ferramenta de screening baseada numa metodologia pública (SEPA / Trend Template de Mark Minervini). Não é aconselhamento financeiro. Dados: Yahoo Finance via yfinance._
