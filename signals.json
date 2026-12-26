@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-25T02:32:37.196675+00:00",
+  "generated_at_utc": "2026-12-26T02:20:15.813273+00:00",
   "as_of_trading_date": "2026-12-24",
   "universe_size": 504,
   "downloaded_ok": 504,
@@ -14,11 +14,27 @@
   },
   "buy_signals": [
     {
+      "ticker": "AAPL",
+      "name": "Apple Inc.",
+      "sector": "Information Technology",
+      "price": 345.67,
+      "rs_rating": 75,
+      "vcp_score": 16.8,
+      "pct_below_52w_high": 4.2,
+      "signal": "BUY - new Trend Template qualifier",
+      "strong_rs": false,
+      "eps_growth_yoy": 11.8,
+      "revenue_growth_yoy": 11.7,
+      "roe": 142.3,
+      "profit_margin": 27.6,
+      "meets_growth_bar": false
+    },
+    {
       "ticker": "GPN",
       "name": "Global Payments",
       "sector": "Financials",
       "price": 90.33,
-      "rs_rating": 76,
+      "rs_rating": 75,
       "vcp_score": 77.6,
       "pct_below_52w_high": 12.0,
       "signal": "BUY - new Trend Template qualifier",
@@ -34,7 +50,7 @@
       "name": "Meta Platforms",
       "sector": "Communication Services",
       "price": 736.89,
-      "rs_rating": 74,
+      "rs_rating": 73,
       "vcp_score": 23.2,
       "pct_below_52w_high": 5.4,
       "signal": "BUY - new Trend Template qualifier",
@@ -50,7 +66,7 @@
       "name": "Garmin",
       "sector": "Consumer Discretionary",
       "price": 285.71,
-      "rs_rating": 73,
+      "rs_rating": 72,
       "vcp_score": 25.8,
       "pct_below_52w_high": 8.4,
       "signal": "BUY - new Trend Template qualifier",
@@ -66,7 +82,7 @@
       "name": "General Motors",
       "sector": "Consumer Discretionary",
       "price": 91.67,
-      "rs_rating": 73,
+      "rs_rating": 72,
       "vcp_score": 0.0,
       "pct_below_52w_high": 2.0,
       "signal": "BUY - new Trend Template qualifier",
@@ -96,21 +112,6 @@
   ],
   "sell_signals": [
     {
-      "ticker": "CRL",
-      "name": "Charles River Laboratories",
-      "sector": "Health Care",
-      "price": NaN,
-      "rs_rating": 98,
-      "vcp_score": null,
-      "pct_below_52w_high": NaN,
-      "signal": "SELL WARNING - saiu do Trend Template",
-      "reasons": [
-        "fechou abaixo da SMA50",
-        "SMA50 cruzou abaixo da SMA150/200",
-        "pre\u00e7o abaixo da SMA150/200"
-      ]
-    },
-    {
       "ticker": "FTNT",
       "name": "Fortinet",
       "sector": "Information Technology",
@@ -124,168 +125,16 @@
       ]
     },
     {
-      "ticker": "ANET",
-      "name": "Arista Networks",
-      "sector": "Information Technology",
-      "price": NaN,
-      "rs_rating": 97,
-      "vcp_score": null,
-      "pct_below_52w_high": NaN,
-      "signal": "SELL WARNING - saiu do Trend Template",
-      "reasons": [
-        "fechou abaixo da SMA50",
-        "SMA50 cruzou abaixo da SMA150/200",
-        "pre\u00e7o abaixo da SMA150/200"
-      ]
-    },
-    {
-      "ticker": "BIIB",
-      "name": "Biogen",
-      "sector": "Health Care",
-      "price": NaN,
-      "rs_rating": 97,
-      "vcp_score": null,
-      "pct_below_52w_high": NaN,
-      "signal": "SELL WARNING - saiu do Trend Template",
-      "reasons": [
-        "fechou abaixo da SMA50",
-        "SMA50 cruzou abaixo da SMA150/200",
-        "pre\u00e7o abaixo da SMA150/200"
-      ]
-    },
-    {
-      "ticker": "CBOE",
-      "name": "Cboe Global Markets",
-      "sector": "Financials",
-      "price": NaN,
-      "rs_rating": 96,
-      "vcp_score": null,
-      "pct_below_52w_high": NaN,
-      "signal": "SELL WARNING - saiu do Trend Template",
-      "reasons": [
-        "fechou abaixo da SMA50",
-        "SMA50 cruzou abaixo da SMA150/200",
-        "pre\u00e7o abaixo da SMA150/200"
-      ]
-    },
-    {
-      "ticker": "CDW",
-      "name": "CDW Corporation",
-      "sector": "Information Technology",
-      "price": NaN,
-      "rs_rating": 95,
-      "vcp_score": null,
-      "pct_below_52w_high": NaN,
-      "signal": "SELL WARNING - saiu do Trend Template",
-      "reasons": [
-        "fechou abaixo da SMA50",
-        "SMA50 cruzou abaixo da SMA150/200",
-        "pre\u00e7o abaixo da SMA150/200"
-      ]
-    },
-    {
-      "ticker": "ADP",
-      "name": "Automatic Data Processing",
-      "sector": "Industrials",
-      "price": NaN,
-      "rs_rating": 92,
-      "vcp_score": null,
-      "pct_below_52w_high": NaN,
-      "signal": "SELL WARNING - saiu do Trend Template",
-      "reasons": [
-        "fechou abaixo da SMA50",
-        "SMA50 cruzou abaixo da SMA150/200",
-        "pre\u00e7o abaixo da SMA150/200"
-      ]
-    },
-    {
-      "ticker": "A",
-      "name": "Agilent Technologies",
-      "sector": "Health Care",
-      "price": NaN,
-      "rs_rating": 90,
-      "vcp_score": null,
-      "pct_below_52w_high": NaN,
-      "signal": "SELL WARNING - saiu do Trend Template",
-      "reasons": [
-        "fechou abaixo da SMA50",
-        "SMA50 cruzou abaixo da SMA150/200",
-        "pre\u00e7o abaixo da SMA150/200"
-      ]
-    },
-    {
-      "ticker": "AMGN",
-      "name": "Amgen",
-      "sector": "Health Care",
-      "price": NaN,
-      "rs_rating": 90,
-      "vcp_score": null,
-      "pct_below_52w_high": NaN,
-      "signal": "SELL WARNING - saiu do Trend Template",
-      "reasons": [
-        "fechou abaixo da SMA50",
-        "SMA50 cruzou abaixo da SMA150/200",
-        "pre\u00e7o abaixo da SMA150/200"
-      ]
-    },
-    {
-      "ticker": "BAX",
-      "name": "Baxter International",
-      "sector": "Health Care",
-      "price": NaN,
-      "rs_rating": 89,
-      "vcp_score": null,
-      "pct_below_52w_high": NaN,
-      "signal": "SELL WARNING - saiu do Trend Template",
-      "reasons": [
-        "fechou abaixo da SMA50",
-        "SMA50 cruzou abaixo da SMA150/200",
-        "pre\u00e7o abaixo da SMA150/200"
-      ]
-    },
-    {
-      "ticker": "BDX",
-      "name": "Becton Dickinson",
-      "sector": "Health Care",
-      "price": NaN,
-      "rs_rating": 89,
-      "vcp_score": null,
-      "pct_below_52w_high": NaN,
-      "signal": "SELL WARNING - saiu do Trend Template",
-      "reasons": [
-        "fechou abaixo da SMA50",
-        "SMA50 cruzou abaixo da SMA150/200",
-        "pre\u00e7o abaixo da SMA150/200"
-      ]
-    },
-    {
       "ticker": "ACN",
       "name": "Accenture",
       "sector": "Information Technology",
-      "price": NaN,
-      "rs_rating": 88,
-      "vcp_score": null,
-      "pct_below_52w_high": NaN,
+      "price": 225.76,
+      "rs_rating": 90,
+      "vcp_score": 9.7,
+      "pct_below_52w_high": 20.2,
       "signal": "SELL WARNING - saiu do Trend Template",
       "reasons": [
-        "fechou abaixo da SMA50",
-        "SMA50 cruzou abaixo da SMA150/200",
-        "pre\u00e7o abaixo da SMA150/200"
-      ]
-    },
-    {
-      "ticker": "ABNB",
-      "name": "Airbnb",
-      "sector": "Consumer Discretionary",
-      "price": NaN,
-      "rs_rating": 87,
-      "vcp_score": null,
-      "pct_below_52w_high": NaN,
-      "signal": "SELL WARNING - saiu do Trend Template",
-      "reasons": [
-        "fechou abaixo da SMA50",
-        "SMA50 cruzou abaixo da SMA150/200",
-        "pre\u00e7o abaixo da SMA150/200"
+        "fechou abaixo da SMA50"
       ]
     },
     {
@@ -319,7 +168,7 @@
       "name": "Target Corporation",
       "sector": "Consumer Staples",
       "price": 157.95,
-      "rs_rating": 85,
+      "rs_rating": 84,
       "vcp_score": 10.1,
       "pct_below_52w_high": 12.7,
       "signal": "SELL WARNING - saiu do Trend Template",
@@ -332,7 +181,7 @@
       "name": "Lilly (Eli)",
       "sector": "Health Care",
       "price": 1349.81,
-      "rs_rating": 84,
+      "rs_rating": 83,
       "vcp_score": 40.3,
       "pct_below_52w_high": 8.5,
       "signal": "SELL WARNING - saiu do Trend Template",
@@ -341,78 +190,16 @@
       ]
     },
     {
-      "ticker": "AJG",
-      "name": "Arthur J. Gallagher & Co.",
-      "sector": "Financials",
-      "price": NaN,
-      "rs_rating": 83,
-      "vcp_score": null,
-      "pct_below_52w_high": NaN,
-      "signal": "SELL WARNING - saiu do Trend Template",
-      "reasons": [
-        "fechou abaixo da SMA50",
-        "SMA50 cruzou abaixo da SMA150/200",
-        "pre\u00e7o abaixo da SMA150/200"
-      ]
-    },
-    {
-      "ticker": "AIZ",
-      "name": "Assurant",
-      "sector": "Financials",
-      "price": NaN,
-      "rs_rating": 83,
-      "vcp_score": null,
-      "pct_below_52w_high": NaN,
-      "signal": "SELL WARNING - saiu do Trend Template",
-      "reasons": [
-        "fechou abaixo da SMA50",
-        "SMA50 cruzou abaixo da SMA150/200",
-        "pre\u00e7o abaixo da SMA150/200"
-      ]
-    },
-    {
-      "ticker": "CTAS",
-      "name": "Cintas",
-      "sector": "Industrials",
-      "price": NaN,
-      "rs_rating": 82,
-      "vcp_score": null,
-      "pct_below_52w_high": NaN,
-      "signal": "SELL WARNING - saiu do Trend Template",
-      "reasons": [
-        "fechou abaixo da SMA50",
-        "SMA50 cruzou abaixo da SMA150/200",
-        "pre\u00e7o abaixo da SMA150/200"
-      ]
-    },
-    {
-      "ticker": "ABBV",
-      "name": "AbbVie",
-      "sector": "Health Care",
-      "price": NaN,
-      "rs_rating": 80,
-      "vcp_score": null,
-      "pct_below_52w_high": NaN,
-      "signal": "SELL WARNING - saiu do Trend Template",
-      "reasons": [
-        "fechou abaixo da SMA50",
-        "SMA50 cruzou abaixo da SMA150/200",
-        "pre\u00e7o abaixo da SMA150/200"
-      ]
-    },
-    {
       "ticker": "ALLE",
       "name": "Allegion",
       "sector": "Industrials",
-      "price": NaN,
-      "rs_rating": 79,
-      "vcp_score": null,
-      "pct_below_52w_high": NaN,
+      "price": 182.76,
+      "rs_rating": 81,
+      "vcp_score": 37.4,
+      "pct_below_52w_high": 6.2,
       "signal": "SELL WARNING - saiu do Trend Template",
       "reasons": [
-        "fechou abaixo da SMA50",
-        "SMA50 cruzou abaixo da SMA150/200",
-        "pre\u00e7o abaixo da SMA150/200"
+        "fechou abaixo da SMA50"
       ]
     },
     {
@@ -420,7 +207,7 @@
       "name": "Est\u00e9e Lauder Companies (The)",
       "sector": "Consumer Staples",
       "price": 104.07,
-      "rs_rating": 79,
+      "rs_rating": 78,
       "vcp_score": 36.2,
       "pct_below_52w_high": 13.3,
       "signal": "SELL WARNING - saiu do Trend Template",
@@ -433,7 +220,7 @@
       "name": "Gilead Sciences",
       "sector": "Health Care",
       "price": 163.33,
-      "rs_rating": 78,
+      "rs_rating": 77,
       "vcp_score": 8.0,
       "pct_below_52w_high": 8.6,
       "signal": "SELL WARNING - saiu do Trend Template",
@@ -442,63 +229,16 @@
       ]
     },
     {
-      "ticker": "ALL",
-      "name": "Allstate",
-      "sector": "Financials",
-      "price": NaN,
-      "rs_rating": 76,
-      "vcp_score": null,
-      "pct_below_52w_high": NaN,
-      "signal": "SELL WARNING - saiu do Trend Template",
-      "reasons": [
-        "fechou abaixo da SMA50",
-        "SMA50 cruzou abaixo da SMA150/200",
-        "pre\u00e7o abaixo da SMA150/200"
-      ]
-    },
-    {
       "ticker": "KO",
       "name": "Coca-Cola Company (The)",
       "sector": "Consumer Staples",
-      "price": NaN,
+      "price": 94.07,
       "rs_rating": 76,
-      "vcp_score": null,
-      "pct_below_52w_high": NaN,
+      "vcp_score": 26.3,
+      "pct_below_52w_high": 5.9,
       "signal": "SELL WARNING - saiu do Trend Template",
       "reasons": [
-        "fechou abaixo da SMA50",
-        "SMA50 cruzou abaixo da SMA150/200",
-        "pre\u00e7o abaixo da SMA150/200"
-      ]
-    },
-    {
-      "ticker": "MO",
-      "name": "Altria",
-      "sector": "Consumer Staples",
-      "price": NaN,
-      "rs_rating": 75,
-      "vcp_score": null,
-      "pct_below_52w_high": NaN,
-      "signal": "SELL WARNING - saiu do Trend Template",
-      "reasons": [
-        "fechou abaixo da SMA50",
-        "SMA50 cruzou abaixo da SMA150/200",
-        "pre\u00e7o abaixo da SMA150/200"
-      ]
-    },
-    {
-      "ticker": "CHD",
-      "name": "Church & Dwight",
-      "sector": "Consumer Staples",
-      "price": NaN,
-      "rs_rating": 75,
-      "vcp_score": null,
-      "pct_below_52w_high": NaN,
-      "signal": "SELL WARNING - saiu do Trend Template",
-      "reasons": [
-        "fechou abaixo da SMA50",
-        "SMA50 cruzou abaixo da SMA150/200",
-        "pre\u00e7o abaixo da SMA150/200"
+        "fechou abaixo da SMA50"
       ]
     },
     {
@@ -506,7 +246,7 @@
       "name": "Marriott International",
       "sector": "Consumer Discretionary",
       "price": 403.45,
-      "rs_rating": 75,
+      "rs_rating": 74,
       "vcp_score": 3.2,
       "pct_below_52w_high": 7.4,
       "signal": "SELL WARNING - saiu do Trend Template",
@@ -519,57 +259,12 @@
       "name": "Host Hotels & Resorts",
       "sector": "Real Estate",
       "price": 23.99,
-      "rs_rating": 74,
+      "rs_rating": 73,
       "vcp_score": 17.2,
       "pct_below_52w_high": 8.5,
       "signal": "SELL WARNING - saiu do Trend Template",
       "reasons": [
         "fechou abaixo da SMA50"
-      ]
-    },
-    {
-      "ticker": "AMZN",
-      "name": "Amazon",
-      "sector": "Consumer Discretionary",
-      "price": NaN,
-      "rs_rating": 73,
-      "vcp_score": null,
-      "pct_below_52w_high": NaN,
-      "signal": "SELL WARNING - saiu do Trend Template",
-      "reasons": [
-        "fechou abaixo da SMA50",
-        "SMA50 cruzou abaixo da SMA150/200",
-        "pre\u00e7o abaixo da SMA150/200"
-      ]
-    },
-    {
-      "ticker": "MMM",
-      "name": "3M",
-      "sector": "Industrials",
-      "price": NaN,
-      "rs_rating": 71,
-      "vcp_score": null,
-      "pct_below_52w_high": NaN,
-      "signal": "SELL WARNING - saiu do Trend Template",
-      "reasons": [
-        "fechou abaixo da SMA50",
-        "SMA50 cruzou abaixo da SMA150/200",
-        "pre\u00e7o abaixo da SMA150/200"
-      ]
-    },
-    {
-      "ticker": "AWK",
-      "name": "American Water Works",
-      "sector": "Utilities",
-      "price": NaN,
-      "rs_rating": 71,
-      "vcp_score": null,
-      "pct_below_52w_high": NaN,
-      "signal": "SELL WARNING - saiu do Trend Template",
-      "reasons": [
-        "fechou abaixo da SMA50",
-        "SMA50 cruzou abaixo da SMA150/200",
-        "pre\u00e7o abaixo da SMA150/200"
       ]
     },
     {
@@ -668,15 +363,13 @@
       "ticker": "CL",
       "name": "Colgate-Palmolive",
       "sector": "Consumer Staples",
-      "price": NaN,
+      "price": 96.31,
       "rs_rating": 65,
-      "vcp_score": null,
-      "pct_below_52w_high": NaN,
+      "vcp_score": 8.1,
+      "pct_below_52w_high": 5.4,
       "signal": "SELL WARNING - saiu do Trend Template",
       "reasons": [
         "fechou abaixo da SMA50",
-        "SMA50 cruzou abaixo da SMA150/200",
-        "pre\u00e7o abaixo da SMA150/200",
         "RS Rating caiu para 65"
       ]
     },
@@ -697,16 +390,14 @@
       "ticker": "BALL",
       "name": "Ball Corporation",
       "sector": "Materials",
-      "price": NaN,
-      "rs_rating": 61,
-      "vcp_score": null,
-      "pct_below_52w_high": NaN,
+      "price": 64.78,
+      "rs_rating": 64,
+      "vcp_score": 19.7,
+      "pct_below_52w_high": 6.6,
       "signal": "SELL WARNING - saiu do Trend Template",
       "reasons": [
         "fechou abaixo da SMA50",
-        "SMA50 cruzou abaixo da SMA150/200",
-        "pre\u00e7o abaixo da SMA150/200",
-        "RS Rating caiu para 61"
+        "RS Rating caiu para 64"
       ]
     },
     {
@@ -714,14 +405,14 @@
       "name": "Incyte",
       "sector": "Health Care",
       "price": 114.94,
-      "rs_rating": 44,
+      "rs_rating": 43,
       "vcp_score": 3.1,
       "pct_below_52w_high": 13.3,
       "signal": "SELL WARNING - saiu do Trend Template",
       "reasons": [
         "fechou abaixo da SMA50",
         "pre\u00e7o abaixo da SMA150/200",
-        "RS Rating caiu para 44"
+        "RS Rating caiu para 43"
       ]
     }
   ],
@@ -732,7 +423,7 @@
       "name": "GameStop Corp.",
       "sector": "Consumer Discretionary",
       "price": 22.22,
-      "rs_rating": 26,
+      "rs_rating": 25,
       "vcp_score": 0.0,
       "pct_below_52w_high": 21.5,
       "passes_trend_template": false,
